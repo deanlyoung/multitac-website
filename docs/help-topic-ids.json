@@ -31,5 +31,6 @@
   "5e3e0f00-9856-46aa-bcaa-7bc03ceb1421": "constant-errors",
   "353aa4b1-61ff-4702-b823-b78d67581740": "formatting-errors",
   "7afb0c92-3cf0-4ac2-85ae-31779ee06968": "timezone-errors",
-  "718bb1ed-edf7-4250-812b-a9f9de0b5d97": "temperature-calculations"
+  "718bb1ed-edf7-4250-812b-a9f9de0b5d97": "temperature-calculations",
+  "0b58b9e8-aeb2-4527-be4e-71d1cb88cf2a": "settings-and-sync"
 }
